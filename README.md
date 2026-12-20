@@ -6,7 +6,7 @@ Players can then use that content in the Sandbox mode and other workshop games.
 
 See the full [Mount API docs](https://sbox.game/dev/doc/game-mounts/) to learn more.
 
-This fork's goal to get [Barji's Grapple!](https://store.steampowered.com/app/1428870) (Version 1.1) in a working state.
+This fork's goal to get [Barji's Grapple!](https://store.steampowered.com/app/1428870) (Version 1.1) in a working state. Without using AI. While also using a laptop thats way under the min requirements to run S&Box.
 ## Supported games
 
 ✅ supported · ⚠️ partial · ❌ not supported · ➖ not applicable · ❔ unverified
@@ -16,4 +16,4 @@ This fork's goal to get [Barji's Grapple!](https://store.steampowered.com/app/14
 
 | Game | Ident | Maps | NPCs | Weapons | Models | Anims | Sounds | Materials |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Grapple!](https://store.steampowered.com/app/1428870) | `barjigrapple` | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| [Grapple!](https://store.steampowered.com/app/1428870) | `barjigrapple` | ✅ | ➖ | ❌ | ✅ | ➖ | ❌ | ❌ |
