@@ -1,0 +1,5 @@
+1. Water should kill you like in the original game
+2. There should be a weapon that is the entire movement set for grapple. the Spear, Glider, and dash are all the same weapon!
+3. Goal object takes you to the next level (depending on if other games mounts do the same, i havent checked)
+4. Lava should still rise infinitely
+5. Remove menu level from list (duplicate of level 1)
